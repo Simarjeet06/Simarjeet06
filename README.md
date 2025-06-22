@@ -10,8 +10,6 @@
 🌟 **About Me**  
 I'm an iOS developer and AI/ML enthusiast passionate about building meaningful solutions. I enjoy working with **Swift**, **SwiftUI**, and diving deep into **deep learning** to solve real-world problems in healthcare, accessibility, and education.
 
-I build **full-stack applications** using **iOS + Flask + Firebase**, and I'm currently exploring **React Native** and **Node.js/Express** to expand my backend capabilities.
-
 ---
 
 🧠 **Currently Exploring:**  
@@ -19,7 +17,6 @@ I build **full-stack applications** using **iOS + Flask + Firebase**, and I'm cu
 - Deep learning with Python, TensorFlow, and Keras  
 - Cross-platform mobile apps using React Native  
 - Backend integrations using Flask, Firebase, and Express.js  
-- Scripting and automation with Shell and Python
 
 ---
 
