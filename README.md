@@ -64,6 +64,29 @@ I build **full-stack applications** using **iOS + Flask + Firebase**, and I'm cu
 
 ---
 
+🎧 **My Coding Mood Board**
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="180" title="Focused coding" />
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="180" title="Midnight bug hunt" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180" title="When the code finally works!" />
+</p>
+
+
+---
+
+📅 **This Week I Learned (TWIL)**  
+- ✨ Basics of React Native gestures  
+- 🎨 How to animate views in UIKit  
+- 🔥 Getting hands-on with Firebase for iOS apps  
+
+---
+
+📜 **Random Dev Quote**  
+> "Code is like humor. When you have to explain it, it’s bad."
+
+---
+
 🚀 **Featured Projects:**  
 - 👩‍⚕️ *SheSafe* – A pregnancy and postpartum care app with ML-based abnormality detection  
 - 📈 *LeetTrack* – A tracker to monitor LeetCode progress and patterns  
