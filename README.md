@@ -85,7 +85,7 @@ I'm an iOS developer and AI/ML enthusiast passionate about building meaningful s
 ---
 
 🚀 **Featured Projects:**  
-- 👩‍⚕️ *SheSafe* – A pregnancy and postpartum care app with ML-based abnormality detection  
+- 👩‍⚕️ *SheSafe* – A SOS Emergency tracker App for Women safety 
 - 📈 *LeetTrack* – A tracker to monitor LeetCode progress and patterns  
 - 🤖 *AI Accessibility Tool* – Enhancing tech accessibility for visually impaired users using computer vision
 
