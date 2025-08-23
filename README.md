@@ -93,7 +93,7 @@ I'm an iOS developer and AI/ML enthusiast passionate about building meaningful s
 
 📫 **Let's Connect:**  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/simarjeet-kaur-b50462249/)  
-- 🌐 [Portfolio](https://yourportfolio.com) 
+- 🌐 [Portfolio](https://my-digital-portfolio-gilt.vercel.app/) 
 - 🧩 [LeetCode](https://leetcode.com/u/Simarjeet_06/)  
 - 📧 [Email](simarjeetkaur6603@gmail.com)
 
