@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300">
+<style>
+.c{fill:none;stroke:#2cb67d;stroke-width:3;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 4s ease-out forwards infinite}
+@keyframes draw{0%{stroke-dashoffset:1400}70%,100%{stroke-dashoffset:0}}
+.ax{stroke:#30363d;stroke-width:1.5}
+.t{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#c9d1d9;font-size:13px}
+.s{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#8b949e;font-size:11px}
+.h{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:15px;font-weight:700}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<rect width="860" height="300" rx="16" fill="#0d1117"/>
+<text x="24" y="30" class="h">training_log.png</text>
+<text x="836" y="30" class="s" text-anchor="end">y: skills ↑   x: epochs →</text>
+<line class="ax" x1="80" y1="250" x2="820" y2="250"/><line class="ax" x1="80" y1="50" x2="80" y2="250"/>
+<line x1="80" y1="105.0" x2="820" y2="105.0" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="80" y1="150.0" x2="820" y2="150.0" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="80" y1="195.0" x2="820" y2="195.0" stroke="#21262d" stroke-dasharray="3 5"/>
+<path class="c" d="M80.0,240.0 L87.4,232.5 L94.8,225.5 L102.2,219.4 L109.6,214.3 L117.0,210.3 L124.4,207.3 L131.8,204.9 L139.2,202.9 L146.6,201.0 L154.0,198.7 L161.4,195.9 L168.8,192.5 L176.2,188.3 L183.6,183.5 L191.0,178.3 L198.4,173.1 L205.8,168.1 L213.2,163.6 L220.6,159.9 L228.0,157.0 L235.4,154.9 L242.8,153.6 L250.2,152.7 L257.6,152.0 L265.0,151.3 L272.4,150.1 L279.8,148.5 L287.2,146.2 L294.6,143.4 L302.0,140.1 L309.4,136.5 L316.8,132.9 L324.2,129.6 L331.6,126.8 L339.0,124.6 L346.4,123.0 L353.8,122.1 L361.2,121.7 L368.6,121.5 L376.0,121.5 L383.4,121.3 L390.8,120.7 L398.2,119.6 L405.6,118.1 L413.0,116.1 L420.4,113.8 L427.8,111.4 L435.2,109.0 L442.6,106.8 L450.0,105.1 L457.4,103.8 L464.8,103.1 L472.2,102.8 L479.6,102.8 L487.0,102.9 L494.4,103.0 L501.8,103.0 L509.2,102.6 L516.6,101.9 L524.0,100.9 L531.4,99.5 L538.8,97.9 L546.2,96.3 L553.6,94.8 L561.0,93.5 L568.4,92.5 L575.8,91.8 L583.2,91.5 L590.6,91.4 L598.0,91.5 L605.4,91.7 L612.8,91.8 L620.2,91.7 L627.6,91.4 L635.0,90.9 L642.4,90.2 L649.8,89.3 L657.2,88.3 L664.6,87.4 L672.0,86.5 L679.4,85.8 L686.8,85.3 L694.2,85.0 L701.6,84.9 L709.0,84.8 L716.4,84.8 L723.8,84.8 L731.2,84.7 L738.6,84.6 L746.0,84.3 L753.4,83.9 L760.8,83.5 L768.2,83.0 L775.6,82.6 L783.0,82.2 L790.4,81.9 L797.8,81.7 L805.2,81.5 L812.6,81.3 L820.0,81.2"/>
+<circle cx="117.0" cy="210.3" r="6" fill="#7f5af0" />
+<text x="127.0" y="198.3" class="t" text-anchor="start">🎓 Thapar CoE · 9.6</text>
+<text x="117.0" y="268" class="s" text-anchor="middle">epoch 0</text>
+<circle cx="324.2" cy="129.6" r="6" fill="#7f5af0" />
+<text x="334.2" y="117.6" class="t" text-anchor="start">🍎 iOS apps</text>
+<text x="324.2" y="268" class="s" text-anchor="middle">epoch 1</text>
+<circle cx="538.8" cy="97.9" r="6" fill="#7f5af0" />
+<text x="548.8" y="123.9" class="t" text-anchor="start">🍅 Zomato · GenAI</text>
+<text x="538.8" y="268" class="s" text-anchor="middle">epoch 2</text>
+<circle cx="783.0" cy="82.2" r="6" fill="#ffd166" class="blink"/>
+<text x="771.0" y="70.2" class="t" text-anchor="end">👀 your team?</text>
+<text x="783.0" y="268" class="s" text-anchor="middle">epoch 3</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330">
+<style>
+.e{stroke:#7f5af0;stroke-opacity:.25;stroke-width:1.4;fill:none}
+.f{stroke:#2cb67d;stroke-width:2;fill:none;stroke-dasharray:6 140;animation:flow 2.6s linear infinite}
+@keyframes flow{from{stroke-dashoffset:146}to{stroke-dashoffset:0}}
+.n{fill:#0d1117;stroke:#7f5af0;stroke-width:2.5;animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{0%,100%{stroke:#7f5af0}50%{stroke:#2cb67d}}
+.t{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#c9d1d9;font-size:14px}
+.s{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#8b949e;font-size:12px}
+.h{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:15px;font-weight:700}
+.out{animation:pop 2.6s ease-in-out infinite;transform-origin:720px 165px}
+@keyframes pop{0%,70%,100%{transform:scale(1)}85%{transform:scale(1.18)}}
+</style>
+<rect width="860" height="330" rx="16" fill="#0d1117"/>
+<text x="24" y="30" class="h">model.forward(simarjeet)</text>
+<text x="836" y="30" class="s" text-anchor="end">// a very scientific architecture</text>
+<path class="e" d="M190,70 L380,45"/>
+<path class="f" d="M190,70 L380,45" style="animation-delay:-0.39s"/>
+<path class="e" d="M190,70 L380,93"/>
+<path class="e" d="M190,70 L380,141"/>
+<path class="f" d="M190,70 L380,141" style="animation-delay:-1.39s"/>
+<path class="e" d="M190,70 L380,189"/>
+<path class="f" d="M190,70 L380,189" style="animation-delay:-0.15s"/>
+<path class="e" d="M190,70 L380,237"/>
+<path class="e" d="M190,70 L380,285"/>
+<path class="f" d="M190,70 L380,285" style="animation-delay:-1.13s"/>
+<path class="e" d="M190,130 L380,45"/>
+<path class="f" d="M190,130 L380,45" style="animation-delay:-0.24s"/>
+<path class="e" d="M190,130 L380,93"/>
+<path class="f" d="M190,130 L380,93" style="animation-delay:-2.15s"/>
+<path class="e" d="M190,130 L380,141"/>
+<path class="f" d="M190,130 L380,141" style="animation-delay:-0.58s"/>
+<path class="e" d="M190,130 L380,189"/>
+<path class="e" d="M190,130 L380,237"/>
+<path class="e" d="M190,130 L380,285"/>
+<path class="e" d="M190,190 L380,45"/>
+<path class="f" d="M190,190 L380,45" style="animation-delay:-2.54s"/>
+<path class="e" d="M190,190 L380,93"/>
+<path class="f" d="M190,190 L380,93" style="animation-delay:-2.23s"/>
+<path class="e" d="M190,190 L380,141"/>
+<path class="f" d="M190,190 L380,141" style="animation-delay:-0.38s"/>
+<path class="e" d="M190,190 L380,189"/>
+<path class="f" d="M190,190 L380,189" style="animation-delay:-0.8s"/>
+<path class="e" d="M190,190 L380,237"/>
+<path class="e" d="M190,190 L380,285"/>
+<path class="f" d="M190,190 L380,285" style="animation-delay:-1.51s"/>
+<path class="e" d="M190,250 L380,45"/>
+<path class="e" d="M190,250 L380,93"/>
+<path class="f" d="M190,250 L380,93" style="animation-delay:-1.42s"/>
+<path class="e" d="M190,250 L380,141"/>
+<path class="f" d="M190,250 L380,141" style="animation-delay:-0.15s"/>
+<path class="e" d="M190,250 L380,189"/>
+<path class="f" d="M190,250 L380,189" style="animation-delay:-1.77s"/>
+<path class="e" d="M190,250 L380,237"/>
+<path class="f" d="M190,250 L380,237" style="animation-delay:-0.82s"/>
+<path class="e" d="M190,250 L380,285"/>
+<path class="e" d="M380,45 L560,95"/>
+<path class="e" d="M380,45 L560,165"/>
+<path class="f" d="M380,45 L560,165" style="animation-delay:-2.07s"/>
+<path class="e" d="M380,45 L560,235"/>
+<path class="e" d="M380,93 L560,95"/>
+<path class="f" d="M380,93 L560,95" style="animation-delay:-1.49s"/>
+<path class="e" d="M380,93 L560,165"/>
+<path class="e" d="M380,93 L560,235"/>
+<path class="e" d="M380,141 L560,95"/>
+<path class="e" d="M380,141 L560,165"/>
+<path class="f" d="M380,141 L560,165" style="animation-delay:-2.55s"/>
+<path class="e" d="M380,141 L560,235"/>
+<path class="f" d="M380,141 L560,235" style="animation-delay:-1.09s"/>
+<path class="e" d="M380,189 L560,95"/>
+<path class="e" d="M380,189 L560,165"/>
+<path class="f" d="M380,189 L560,165" style="animation-delay:-1.27s"/>
+<path class="e" d="M380,189 L560,235"/>
+<path class="f" d="M380,189 L560,235" style="animation-delay:-1.74s"/>
+<path class="e" d="M380,237 L560,95"/>
+<path class="e" d="M380,237 L560,165"/>
+<path class="e" d="M380,237 L560,235"/>
+<path class="e" d="M380,285 L560,95"/>
+<path class="f" d="M380,285 L560,95" style="animation-delay:-1.81s"/>
+<path class="e" d="M380,285 L560,165"/>
+<path class="e" d="M380,285 L560,235"/>
+<path class="e" d="M560,95 L720,165"/>
+<path class="e" d="M560,165 L720,165"/>
+<path class="e" d="M560,235 L720,165"/>
+<circle class="n" cx="190" cy="70" r="9" style="animation-delay:-0.00s"/>
+<circle class="n" cx="190" cy="130" r="9" style="animation-delay:-0.20s"/>
+<circle class="n" cx="190" cy="190" r="9" style="animation-delay:-0.40s"/>
+<circle class="n" cx="190" cy="250" r="9" style="animation-delay:-0.60s"/>
+<circle class="n" cx="380" cy="45" r="9" style="animation-delay:-0.50s"/>
+<circle class="n" cx="380" cy="93" r="9" style="animation-delay:-0.70s"/>
+<circle class="n" cx="380" cy="141" r="9" style="animation-delay:-0.90s"/>
+<circle class="n" cx="380" cy="189" r="9" style="animation-delay:-1.10s"/>
+<circle class="n" cx="380" cy="237" r="9" style="animation-delay:-1.30s"/>
+<circle class="n" cx="380" cy="285" r="9" style="animation-delay:-1.50s"/>
+<circle class="n" cx="560" cy="95" r="9" style="animation-delay:-1.00s"/>
+<circle class="n" cx="560" cy="165" r="9" style="animation-delay:-1.20s"/>
+<circle class="n" cx="560" cy="235" r="9" style="animation-delay:-1.40s"/>
+<text x="170" y="75" class="t" text-anchor="end">☕ chai</text>
+<text x="170" y="135" class="t" text-anchor="end">🧠 curiosity</text>
+<text x="170" y="195" class="t" text-anchor="end">🏋️ gym</text>
+<text x="170" y="255" class="t" text-anchor="end">🐛 bugs</text>
+<g class="out"><circle cx="720" cy="165" r="16" fill="#2cb67d"/><text x="720" y="171" text-anchor="middle" font-size="16">🚀</text></g>
+<text x="720" y="205" class="t" text-anchor="middle">shipped code</text>
+<text x="380" y="316" class="s" text-anchor="middle">LLMs · CV</text>
+<text x="560" y="316" class="s" text-anchor="middle">C++ · infra</text>
+<text x="190" y="316" class="s" text-anchor="middle">inputs</text>
+<text x="720" y="316" class="s" text-anchor="middle">output</text>
+</svg>
