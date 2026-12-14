@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/simarjeet-kaur-b50462249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://my-digital-portfolio-gilt.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://simarjeet-new-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🏝️_Play_my_portfolio-7F5AF0?style=for-the-badge&logo=threedotjs&logoColor=white"/></a>
   <a href="https://leetcode.com/u/Simarjeet_06/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="mailto:simarjeetkaur6603@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=Simarjeet06&style=for-the-badge&color=2cb67d&label=HUMANS+(%26+BOTS)+HERE"/>
@@ -44,6 +44,28 @@
 <tr><td>🚀 <b>Intended use</b></td><td>Full-time <b>SDE / AI-ML Engineer</b> roles · Gurgaon/NCR or remote</td></tr>
 <tr><td>🔌 <b>Inference endpoint</b></td><td><a href="mailto:simarjeetkaur6603@gmail.com">simarjeetkaur6603@gmail.com</a></td></tr>
 </table>
+
+---
+
+## 🏝️ Simar's Island: my portfolio, but playable
+
+<p align="center">
+  <a href="https://simarjeet-new-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/▶_Enter_the_island-simarjeet--new--portfolio.vercel.app-2cb67d?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+  </a>
+</p>
+
+> *A small 3D world made of the things I've built.* Skip the scroll-through résumé: drive the van around and explore.
+
+| 🗺️ Stop | What's there |
+|---|---|
+| 🏭 **GenAI factory** | My experience, with LLM pipelines running on the line |
+| 🌳 **Skills grove** | What I work with |
+| 🥾 **Learning trail** | What I'm picking up next |
+| 📻 **Latency FM** | The island's radio station (yes, really) |
+| 📬 **Mailbox** | Say hi |
+
+<sub>🚐 Pro tip: the van drifts. 🌙 Press <kbd>N</kbd> for night mode.</sub>
 
 ---
 
