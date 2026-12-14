@@ -25,10 +25,10 @@
 
 ---
 
-## 🧬 `model.forward(simarjeet)`
+## 🧬 `train.py --run simarjeet-v2026`
 
 <p align="center">
-  <img src="assets/neural-me.svg" width="100%" alt="An animated neural network: inputs chai, curiosity, gym and bugs flow through hidden layers to an output of shipped code"/>
+  <img src="assets/training-run.svg" width="100%" alt="Animated training dashboard: a neural network with inputs papers, curiosity, discipline, data and bugs; a skills curve that saves checkpoints at Thapar, iOS apps and Zomato GenAI on the way to your team; hyperparameters including gym as regularization; and a progress bar loading the next epoch"/>
 </p>
 
 ---
@@ -169,14 +169,6 @@ A single-file pipeline tracker with message templates that I built to run my own
 | 🧠 [**DSA-Progress**](https://github.com/Simarjeet06/DSA-Progress) | Daily Striver A2Z / Blind 75 solutions | C++ |
 
 </details>
-
----
-
-## 📈 Training Log
-
-<p align="center">
-  <img src="assets/training-log.svg" width="100%" alt="A playful training curve of my career: Thapar, iOS apps, Zomato GenAI, and next, your team"/>
-</p>
 
 ---
 
