@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="564" viewBox="0 0 914 564">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1a"/><stop offset="1" stop-color="#151030"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2cb67d" stop-opacity=".28"/><stop offset="1" stop-color="#2cb67d" stop-opacity="0"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f5f9"/><stop offset=".5" stop-color="#9aa4b2"/><stop offset="1" stop-color="#4a5260"/></linearGradient>
+<pattern id="stripes" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="16" fill="#fff" fill-opacity=".18"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="16 0" dur="0.8s" repeatCount="indefinite" additive="sum"/></pattern>
+<radialGradient id="nP" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#e4dbff"/><stop offset=".45" stop-color="#7f5af0"/><stop offset="1" stop-color="#2a1670"/></radialGradient>
+<radialGradient id="nG" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d6ffec"/><stop offset=".45" stop-color="#2cb67d"/><stop offset="1" stop-color="#0b4a30"/></radialGradient>
+<radialGradient id="nC" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#e3f6ff"/><stop offset=".45" stop-color="#3ab7ff"/><stop offset="1" stop-color="#0b3d66"/></radialGradient>
+<radialGradient id="nY" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#ffd166"/><stop offset="1" stop-color="#9a6b00"/></radialGradient>
+</defs>
+<style>.t{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#e6edf3;font-size:12.5px} .s{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#8b949e;font-size:11px} .h{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:15px;font-weight:700}
+.v{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:14px;font-weight:700} .cap{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:10px;font-weight:700;letter-spacing:1.6px}
+.e{stroke:#8f7cff;stroke-opacity:.16;stroke-width:1.1;fill:none}
+.n{animation:br 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes br{0%,100%{transform:scale(1)}50%{transform:scale(1.16)}}
+.blink{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:.15}}
+.curl{animation:curl 1.6s ease-in-out infinite;transform-origin:0px 0px}@keyframes curl{0%,100%{transform:rotate(0)}50%{transform:rotate(-75deg)}}
+.spark{stroke-dasharray:200;animation:sp 3s linear infinite}@keyframes sp{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+</style>
+<rect x="10" y="12" width="900" height="550" rx="18" fill="#05060c"/>
+<rect x="5" y="6" width="900" height="550" rx="18" fill="#3a2a7a"/>
+<rect width="900" height="550" rx="18" fill="url(#bg)" stroke="#7f5af0" stroke-opacity=".35"/>
+<rect width="900" height="550" rx="18" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="899" height="40" rx="18" fill="#fff" fill-opacity=".03"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="450.0" y="26" class="h" text-anchor="middle">train.py --run simarjeet-v2026</text>
+<circle class="blink" cx="804" cy="21" r="4.5" fill="#2cb67d"/><text x="876" y="25" class="s" text-anchor="end" style="fill:#2cb67d">running</text>
+<rect x="24" y="61" width="410" height="290" rx="14" fill="#05060c"/>
+<rect x="20" y="56" width="410" height="290" rx="14" fill="#ffffff" fill-opacity=".025" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="36" y="78" class="cap" fill="#7f5af0">● MODEL</text>
+<path class="e" d="M150,100 L250,110"/>
+<path class="e" d="M150,100 L250,170"/>
+<path class="e" d="M150,100 L250,230"/>
+<path class="e" d="M150,100 L250,290"/>
+<path class="e" d="M150,150 L250,110"/>
+<path class="e" d="M150,150 L250,170"/>
+<path class="e" d="M150,150 L250,230"/>
+<path class="e" d="M150,150 L250,290"/>
+<path class="e" d="M150,200 L250,110"/>
+<path class="e" d="M150,200 L250,170"/>
+<path class="e" d="M150,200 L250,230"/>
+<path class="e" d="M150,200 L250,290"/>
+<path class="e" d="M150,250 L250,110"/>
+<path class="e" d="M150,250 L250,170"/>
+<path class="e" d="M150,250 L250,230"/>
+<path class="e" d="M150,250 L250,290"/>
+<path class="e" d="M150,300 L250,110"/>
+<path class="e" d="M150,300 L250,170"/>
+<path class="e" d="M150,300 L250,230"/>
+<path class="e" d="M150,300 L250,290"/>
+<path class="e" d="M250,110 L330,140"/>
+<path class="e" d="M250,110 L330,200"/>
+<path class="e" d="M250,110 L330,260"/>
+<path class="e" d="M250,170 L330,140"/>
+<path class="e" d="M250,170 L330,200"/>
+<path class="e" d="M250,170 L330,260"/>
+<path class="e" d="M250,230 L330,140"/>
+<path class="e" d="M250,230 L330,200"/>
+<path class="e" d="M250,230 L330,260"/>
+<path class="e" d="M250,290 L330,140"/>
+<path class="e" d="M250,290 L330,200"/>
+<path class="e" d="M250,290 L330,260"/>
+<path class="e" d="M330,140 L395,200"/>
+<path class="e" d="M330,200 L395,200"/>
+<path class="e" d="M330,260 L395,200"/>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="2.32s" begin="-1.84s" repeatCount="indefinite" path="M150,300 L250,110"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="2.16s" begin="-0.17s" repeatCount="indefinite" path="M250,110 L330,260"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.53s" begin="-0.00s" repeatCount="indefinite" path="M150,100 L250,170"/></circle>
+<circle r="2.4" fill="#2cb67d" filter="url(#glow)"><animateMotion dur="1.61s" begin="-0.52s" repeatCount="indefinite" path="M250,290 L330,140"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="2.27s" begin="-0.69s" repeatCount="indefinite" path="M250,170 L330,200"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="1.94s" begin="-1.63s" repeatCount="indefinite" path="M150,150 L250,290"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="1.58s" begin="-2.32s" repeatCount="indefinite" path="M250,110 L330,140"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="2.37s" begin="-2.14s" repeatCount="indefinite" path="M330,140 L395,200"/></circle>
+<circle r="2.4" fill="#ff6ec7" filter="url(#glow)"><animateMotion dur="1.42s" begin="-1.00s" repeatCount="indefinite" path="M150,150 L250,170"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="1.66s" begin="-0.80s" repeatCount="indefinite" path="M150,100 L250,290"/></circle>
+<circle r="2.4" fill="#2cb67d" filter="url(#glow)"><animateMotion dur="2.00s" begin="-1.70s" repeatCount="indefinite" path="M150,200 L250,290"/></circle>
+<circle r="2.4" fill="#2cb67d" filter="url(#glow)"><animateMotion dur="1.71s" begin="-1.96s" repeatCount="indefinite" path="M150,250 L250,290"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="2.10s" begin="-0.44s" repeatCount="indefinite" path="M250,290 L330,260"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="2.10s" begin="-0.14s" repeatCount="indefinite" path="M150,250 L250,110"/></circle>
+<circle r="2.4" fill="#2cb67d" filter="url(#glow)"><animateMotion dur="2.35s" begin="-0.86s" repeatCount="indefinite" path="M150,300 L250,170"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.42s" begin="-1.89s" repeatCount="indefinite" path="M250,170 L330,260"/></circle>
+<circle r="2.4" fill="#ff6ec7" filter="url(#glow)"><animateMotion dur="1.78s" begin="-2.02s" repeatCount="indefinite" path="M150,300 L250,230"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.45s" begin="-0.43s" repeatCount="indefinite" path="M330,200 L395,200"/></circle>
+<circle r="2.4" fill="#3ab7ff" filter="url(#glow)"><animateMotion dur="1.52s" begin="-0.59s" repeatCount="indefinite" path="M150,100 L250,110"/></circle>
+<circle r="2.4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.74s" begin="-0.85s" repeatCount="indefinite" path="M150,150 L250,230"/></circle>
+<circle r="2.4" fill="#ff6ec7" filter="url(#glow)"><animateMotion dur="2.18s" begin="-0.26s" repeatCount="indefinite" path="M250,170 L330,140"/></circle>
+<circle r="2.4" fill="#ff6ec7" filter="url(#glow)"><animateMotion dur="2.26s" begin="-0.09s" repeatCount="indefinite" path="M150,150 L250,110"/></circle>
+<ellipse cx="152" cy="112" rx="8.8" ry="2.8" fill="url(#sh)"/><g class="n" style="animation-delay:-0.00s"><circle cx="150" cy="100" r="8" fill="url(#nP)" filter="url(#glow)"/><circle cx="147.2" cy="96.8" r="2.24" fill="#fff" fill-opacity=".85"/></g>
+<text x="134" y="104" class="t" text-anchor="end">📄 papers</text>
+<ellipse cx="152" cy="162" rx="8.8" ry="2.8" fill="url(#sh)"/><g class="n" style="animation-delay:-0.40s"><circle cx="150" cy="150" r="8" fill="url(#nP)" filter="url(#glow)"/><circle cx="147.2" cy="146.8" r="2.24" fill="#fff" fill-opacity=".85"/></g>
+<text x="134" y="154" class="t" text-anchor="end">🧠 curiosity</text>
+<ellipse cx="152" cy="212" rx="8.8" ry="2.8" fill="url(#sh)"/><g class="n" style="animation-delay:-0.80s"><circle cx="150" cy="200" r="8" fill="url(#nP)" filter="url(#glow)"/><circle cx="147.2" cy="196.8" r="2.24" fill="#fff" fill-opacity=".85"/></g>
+<text x="134" y="204" class="t" text-anchor="end">🏋️ discipline</text>
+<ellipse cx="152" cy="262" rx="8.8" ry="2.8" fill="url(#sh)"/><g class="n" style="animation-delay:-1.20s"><circle cx="150" cy="250" r="8" fill="url(#nP)" filter="url(#glow)"/><circle cx="147.2" cy="246.8" r="2.24" fill="#fff" fill-opacity=".85"/></g>
+<text x="134" y="254" class="t" text-anchor="end">📊 data</text>
+<ellipse cx="152" cy="312" rx="8.8" ry="2.8" fill="url(#sh)"/><g class="n" style="animation-delay:-1.60s"><circle cx="150" cy="300" r="8" fill="url(#nP)" filter="url(#glow)"/><circle cx="147.2" cy="296.8" r="2.24" fill="#fff" fill-opacity=".85"/></g>
+<text x="134" y="304" class="t" text-anchor="end">🐛 bugs</text>
+<ellipse cx="252" cy="121" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.00s"><circle cx="250" cy="110" r="7" fill="url(#nC)" filter="url(#glow)"/><circle cx="247.55" cy="107.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="252" cy="181" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.30s"><circle cx="250" cy="170" r="7" fill="url(#nC)" filter="url(#glow)"/><circle cx="247.55" cy="167.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="252" cy="241" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.60s"><circle cx="250" cy="230" r="7" fill="url(#nC)" filter="url(#glow)"/><circle cx="247.55" cy="227.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="252" cy="301" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.90s"><circle cx="250" cy="290" r="7" fill="url(#nC)" filter="url(#glow)"/><circle cx="247.55" cy="287.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="332" cy="151" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.00s"><circle cx="330" cy="140" r="7" fill="url(#nG)" filter="url(#glow)"/><circle cx="327.55" cy="137.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="332" cy="211" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.35s"><circle cx="330" cy="200" r="7" fill="url(#nG)" filter="url(#glow)"/><circle cx="327.55" cy="197.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="332" cy="271" rx="7.700000000000001" ry="2.4499999999999997" fill="url(#sh)"/><g class="n" style="animation-delay:-0.70s"><circle cx="330" cy="260" r="7" fill="url(#nG)" filter="url(#glow)"/><circle cx="327.55" cy="257.2" r="1.9600000000000002" fill="#fff" fill-opacity=".85"/></g>
+<ellipse cx="397" cy="217" rx="14.3" ry="4.55" fill="url(#sh)"/><g class="n" style="animation-delay:-0.00s"><circle cx="395" cy="200" r="13" fill="url(#nY)" filter="url(#glow)"/><circle cx="390.45" cy="194.8" r="3.6400000000000006" fill="#fff" fill-opacity=".85"/></g>
+<text x="395" y="205" text-anchor="middle" font-size="12">🚀</text>
+<text x="250" y="325" class="s" text-anchor="middle">GenAI</text><text x="330" y="325" class="s" text-anchor="middle">systems</text><text x="395" y="325" class="s" text-anchor="middle">ship</text>
+<rect x="449" y="61" width="435" height="290" rx="14" fill="#05060c"/>
+<rect x="445" y="56" width="435" height="290" rx="14" fill="#ffffff" fill-opacity=".025" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="461" y="78" class="cap" fill="#2cb67d">● TRAIN / SKILLS</text>
+<line x1="480" y1="167.5" x2="855" y2="167.5" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="480" y1="215.0" x2="855" y2="215.0" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="480" y1="262.5" x2="855" y2="262.5" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="480" y1="310" x2="855" y2="310" stroke="#30363d"/>
+<clipPath id="ac"><rect x="480" y="100" width="0" height="210"><animate attributeName="width" values="0;375;375" keyTimes="0;0.9;1" dur="9.0s" repeatCount="indefinite"/></rect></clipPath>
+<path d="M480.0,310.0 L483.1,304.2 L486.2,298.8 L489.4,293.7 L492.5,289.1 L495.6,285.1 L498.8,281.7 L501.9,278.8 L505.0,276.3 L508.1,274.2 L511.2,272.3 L514.4,270.4 L517.5,268.4 L520.6,266.2 L523.8,263.7 L526.9,260.9 L530.0,257.7 L533.1,254.2 L536.2,250.4 L539.4,246.5 L542.5,242.5 L545.6,238.7 L548.8,235.1 L551.9,231.8 L555.0,229.0 L558.1,226.6 L561.2,224.6 L564.4,223.1 L567.5,221.9 L570.6,220.9 L573.8,220.1 L576.9,219.2 L580.0,218.2 L583.1,217.0 L586.2,215.6 L589.4,213.8 L592.5,211.7 L595.6,209.4 L598.8,206.9 L601.9,204.2 L605.0,201.6 L608.1,199.0 L611.2,196.7 L614.4,194.6 L617.5,192.8 L620.6,191.4 L623.8,190.3 L626.9,189.6 L630.0,189.0 L633.1,188.7 L636.2,188.4 L639.4,188.0 L642.5,187.6 L645.6,186.9 L648.8,186.0 L651.9,184.9 L655.0,183.6 L658.1,182.0 L661.2,180.3 L664.4,178.5 L667.5,176.8 L670.6,175.1 L673.8,173.6 L676.9,172.3 L680.0,171.2 L683.1,170.4 L686.2,169.8 L689.4,169.5 L692.5,169.3 L695.6,169.2 L698.8,169.1 L701.9,168.9 L705.0,168.7 L708.1,168.3 L711.2,167.8 L714.4,167.1 L717.5,166.2 L720.6,165.2 L723.8,164.1 L726.9,162.9 L730.0,161.8 L733.1,160.8 L736.2,159.8 L739.4,159.1 L742.5,158.4 L745.6,158.0 L748.8,157.7 L751.9,157.5 L755.0,157.4 L758.1,157.4 L761.2,157.3 L764.4,157.2 L767.5,157.0 L770.6,156.8 L773.8,156.4 L776.9,155.9 L780.0,155.4 L783.1,154.7 L786.2,154.1 L789.4,153.4 L792.5,152.8 L795.6,152.3 L798.8,151.8 L801.9,151.4 L805.0,151.0 L808.1,150.8 L811.2,150.6 L814.4,150.4 L817.5,150.3 L820.6,150.2 L823.8,150.0 L826.9,149.9 L830.0,149.7 L833.1,149.4 L836.2,149.1 L839.4,148.8 L842.5,148.5 L845.6,148.3 L848.8,148.0 L851.9,147.7 L855.0,147.5 L855,310 L480,310 Z" fill="url(#area)" clip-path="url(#ac)"/>
+<path d="M480.0,310.0 L483.1,304.2 L486.2,298.8 L489.4,293.7 L492.5,289.1 L495.6,285.1 L498.8,281.7 L501.9,278.8 L505.0,276.3 L508.1,274.2 L511.2,272.3 L514.4,270.4 L517.5,268.4 L520.6,266.2 L523.8,263.7 L526.9,260.9 L530.0,257.7 L533.1,254.2 L536.2,250.4 L539.4,246.5 L542.5,242.5 L545.6,238.7 L548.8,235.1 L551.9,231.8 L555.0,229.0 L558.1,226.6 L561.2,224.6 L564.4,223.1 L567.5,221.9 L570.6,220.9 L573.8,220.1 L576.9,219.2 L580.0,218.2 L583.1,217.0 L586.2,215.6 L589.4,213.8 L592.5,211.7 L595.6,209.4 L598.8,206.9 L601.9,204.2 L605.0,201.6 L608.1,199.0 L611.2,196.7 L614.4,194.6 L617.5,192.8 L620.6,191.4 L623.8,190.3 L626.9,189.6 L630.0,189.0 L633.1,188.7 L636.2,188.4 L639.4,188.0 L642.5,187.6 L645.6,186.9 L648.8,186.0 L651.9,184.9 L655.0,183.6 L658.1,182.0 L661.2,180.3 L664.4,178.5 L667.5,176.8 L670.6,175.1 L673.8,173.6 L676.9,172.3 L680.0,171.2 L683.1,170.4 L686.2,169.8 L689.4,169.5 L692.5,169.3 L695.6,169.2 L698.8,169.1 L701.9,168.9 L705.0,168.7 L708.1,168.3 L711.2,167.8 L714.4,167.1 L717.5,166.2 L720.6,165.2 L723.8,164.1 L726.9,162.9 L730.0,161.8 L733.1,160.8 L736.2,159.8 L739.4,159.1 L742.5,158.4 L745.6,158.0 L748.8,157.7 L751.9,157.5 L755.0,157.4 L758.1,157.4 L761.2,157.3 L764.4,157.2 L767.5,157.0 L770.6,156.8 L773.8,156.4 L776.9,155.9 L780.0,155.4 L783.1,154.7 L786.2,154.1 L789.4,153.4 L792.5,152.8 L795.6,152.3 L798.8,151.8 L801.9,151.4 L805.0,151.0 L808.1,150.8 L811.2,150.6 L814.4,150.4 L817.5,150.3 L820.6,150.2 L823.8,150.0 L826.9,149.9 L830.0,149.7 L833.1,149.4 L836.2,149.1 L839.4,148.8 L842.5,148.5 L845.6,148.3 L848.8,148.0 L851.9,147.7 L855.0,147.5" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="3"/>
+<path d="M480.0,310.0 L483.1,304.2 L486.2,298.8 L489.4,293.7 L492.5,289.1 L495.6,285.1 L498.8,281.7 L501.9,278.8 L505.0,276.3 L508.1,274.2 L511.2,272.3 L514.4,270.4 L517.5,268.4 L520.6,266.2 L523.8,263.7 L526.9,260.9 L530.0,257.7 L533.1,254.2 L536.2,250.4 L539.4,246.5 L542.5,242.5 L545.6,238.7 L548.8,235.1 L551.9,231.8 L555.0,229.0 L558.1,226.6 L561.2,224.6 L564.4,223.1 L567.5,221.9 L570.6,220.9 L573.8,220.1 L576.9,219.2 L580.0,218.2 L583.1,217.0 L586.2,215.6 L589.4,213.8 L592.5,211.7 L595.6,209.4 L598.8,206.9 L601.9,204.2 L605.0,201.6 L608.1,199.0 L611.2,196.7 L614.4,194.6 L617.5,192.8 L620.6,191.4 L623.8,190.3 L626.9,189.6 L630.0,189.0 L633.1,188.7 L636.2,188.4 L639.4,188.0 L642.5,187.6 L645.6,186.9 L648.8,186.0 L651.9,184.9 L655.0,183.6 L658.1,182.0 L661.2,180.3 L664.4,178.5 L667.5,176.8 L670.6,175.1 L673.8,173.6 L676.9,172.3 L680.0,171.2 L683.1,170.4 L686.2,169.8 L689.4,169.5 L692.5,169.3 L695.6,169.2 L698.8,169.1 L701.9,168.9 L705.0,168.7 L708.1,168.3 L711.2,167.8 L714.4,167.1 L717.5,166.2 L720.6,165.2 L723.8,164.1 L726.9,162.9 L730.0,161.8 L733.1,160.8 L736.2,159.8 L739.4,159.1 L742.5,158.4 L745.6,158.0 L748.8,157.7 L751.9,157.5 L755.0,157.4 L758.1,157.4 L761.2,157.3 L764.4,157.2 L767.5,157.0 L770.6,156.8 L773.8,156.4 L776.9,155.9 L780.0,155.4 L783.1,154.7 L786.2,154.1 L789.4,153.4 L792.5,152.8 L795.6,152.3 L798.8,151.8 L801.9,151.4 L805.0,151.0 L808.1,150.8 L811.2,150.6 L814.4,150.4 L817.5,150.3 L820.6,150.2 L823.8,150.0 L826.9,149.9 L830.0,149.7 L833.1,149.4 L836.2,149.1 L839.4,148.8 L842.5,148.5 L845.6,148.3 L848.8,148.0 L851.9,147.7 L855.0,147.5" fill="none" stroke="#2cb67d" stroke-width="3" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="429" stroke-dashoffset="429"><animate attributeName="stroke-dashoffset" values="429;0;0" keyTimes="0;0.9;1" dur="9.0s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#fff" filter="url(#glow)"><animateMotion dur="9.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.9;1" calcMode="linear" path="M480.0,310.0 L483.1,304.2 L486.2,298.8 L489.4,293.7 L492.5,289.1 L495.6,285.1 L498.8,281.7 L501.9,278.8 L505.0,276.3 L508.1,274.2 L511.2,272.3 L514.4,270.4 L517.5,268.4 L520.6,266.2 L523.8,263.7 L526.9,260.9 L530.0,257.7 L533.1,254.2 L536.2,250.4 L539.4,246.5 L542.5,242.5 L545.6,238.7 L548.8,235.1 L551.9,231.8 L555.0,229.0 L558.1,226.6 L561.2,224.6 L564.4,223.1 L567.5,221.9 L570.6,220.9 L573.8,220.1 L576.9,219.2 L580.0,218.2 L583.1,217.0 L586.2,215.6 L589.4,213.8 L592.5,211.7 L595.6,209.4 L598.8,206.9 L601.9,204.2 L605.0,201.6 L608.1,199.0 L611.2,196.7 L614.4,194.6 L617.5,192.8 L620.6,191.4 L623.8,190.3 L626.9,189.6 L630.0,189.0 L633.1,188.7 L636.2,188.4 L639.4,188.0 L642.5,187.6 L645.6,186.9 L648.8,186.0 L651.9,184.9 L655.0,183.6 L658.1,182.0 L661.2,180.3 L664.4,178.5 L667.5,176.8 L670.6,175.1 L673.8,173.6 L676.9,172.3 L680.0,171.2 L683.1,170.4 L686.2,169.8 L689.4,169.5 L692.5,169.3 L695.6,169.2 L698.8,169.1 L701.9,168.9 L705.0,168.7 L708.1,168.3 L711.2,167.8 L714.4,167.1 L717.5,166.2 L720.6,165.2 L723.8,164.1 L726.9,162.9 L730.0,161.8 L733.1,160.8 L736.2,159.8 L739.4,159.1 L742.5,158.4 L745.6,158.0 L748.8,157.7 L751.9,157.5 L755.0,157.4 L758.1,157.4 L761.2,157.3 L764.4,157.2 L767.5,157.0 L770.6,156.8 L773.8,156.4 L776.9,155.9 L780.0,155.4 L783.1,154.7 L786.2,154.1 L789.4,153.4 L792.5,152.8 L795.6,152.3 L798.8,151.8 L801.9,151.4 L805.0,151.0 L808.1,150.8 L811.2,150.6 L814.4,150.4 L817.5,150.3 L820.6,150.2 L823.8,150.0 L826.9,149.9 L830.0,149.7 L833.1,149.4 L836.2,149.1 L839.4,148.8 L842.5,148.5 L845.6,148.3 L848.8,148.0 L851.9,147.7 L855.0,147.5"/></circle>
+<text x="492.5" y="328" class="s" text-anchor="middle">ep0</text>
+<circle cx="492.5" cy="289.1" r="6" fill="#30363d" stroke="#0b0f1a" stroke-width="2"><animate attributeName="fill" values="#30363d;#30363d;#7f5af0;#7f5af0" keyTimes="0;0.051;0.061;1" dur="9.0s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.051;0.071;0.231;0.251;1" dur="9.0s" repeatCount="indefinite"/><rect x="624.2" y="74" width="233.79999999999998" height="28" rx="8" fill="#05060c"/><rect x="621.2" y="70" width="233.79999999999998" height="28" rx="8" fill="#1d1840" stroke="#2cb67d" stroke-opacity=".7"/><text x="633.2" y="88" class="t">💾 🎓 thapar-coe-9.6.ckpt</text></g>
+<text x="601.9" y="328" class="s" text-anchor="middle">ep1</text>
+<circle cx="601.9" cy="204.2" r="6" fill="#30363d" stroke="#0b0f1a" stroke-width="2"><animate attributeName="fill" values="#30363d;#30363d;#7f5af0;#7f5af0" keyTimes="0;0.347;0.357;1" dur="9.0s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.347;0.367;0.527;0.547;1" dur="9.0s" repeatCount="indefinite"/><rect x="671.0" y="74" width="187.0" height="28" rx="8" fill="#05060c"/><rect x="668.0" y="70" width="187.0" height="28" rx="8" fill="#1d1840" stroke="#2cb67d" stroke-opacity=".7"/><text x="680.0" y="88" class="t">💾 📱 ios-apps.ckpt</text></g>
+<text x="714.4" y="328" class="s" text-anchor="middle">ep2</text>
+<circle cx="714.4" cy="167.1" r="6" fill="#30363d" stroke="#0b0f1a" stroke-width="2"><animate attributeName="fill" values="#30363d;#30363d;#7f5af0;#7f5af0" keyTimes="0;0.601;0.611;1" dur="9.0s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.601;0.621;0.781;0.801;1" dur="9.0s" repeatCount="indefinite"/><rect x="639.8" y="74" width="218.2" height="28" rx="8" fill="#05060c"/><rect x="636.8" y="70" width="218.2" height="28" rx="8" fill="#1d1840" stroke="#2cb67d" stroke-opacity=".7"/><text x="648.8" y="88" class="t">💾 🍅 zomato-genai.ckpt</text></g>
+<text x="842.5" y="328" class="s" text-anchor="middle">ep3</text>
+<circle cx="842.5" cy="148.5" r="6" fill="#30363d" stroke="#0b0f1a" stroke-width="2"><animate attributeName="fill" values="#30363d;#30363d;#ffd166;#ffd166" keyTimes="0;0.874;0.884;1" dur="9.0s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.874;0.894;0.970;0.990;1" dur="9.0s" repeatCount="indefinite"/><rect x="647.6" y="74" width="210.4" height="28" rx="8" fill="#05060c"/><rect x="644.6" y="70" width="210.4" height="28" rx="8" fill="#1d1840" stroke="#ffd166" stroke-opacity=".7"/><text x="656.6" y="88" class="t">💾 👀 your-team.ckpt ?</text></g>
+<text x="855" y="344" class="s" text-anchor="end">skills ↑  ·  epochs →</text>
+<text x="24" y="376" class="cap" fill="#ffd166">● HYPERPARAMETERS</text>
+<rect x="24" y="393" width="203" height="92" rx="12" fill="#05060c"/>
+<rect x="20" y="388" width="203" height="92" rx="12" fill="#1a1636" stroke="#7f5af0" stroke-opacity=".5"/>
+<rect x="20" y="388" width="203" height="4" rx="2" fill="#7f5af0"/>
+<text x="34" y="414" class="cap" fill="#7f5af0">LEARNING RATE</text>
+<text x="34" y="440" class="v">curiosity-driven</text>
+<text x="34" y="462" class="s" style="font-size:10px">never decays</text>
+<path class="spark" d="M158,409.0 L161,408.7 L164,408.1 L167,407.8 L170,408.4 L173,409.8 L176,411.3 L179,412.1 L182,411.2 L185,408.9 L188,406.1 L191,404.2 L194,404.4 L197,407.2 L200,411.3 L203,414.9 L206,416.0 L209,413.7 L212,408.7" fill="none" stroke="#7f5af0" stroke-width="2"/>
+<rect x="239" y="393" width="203" height="92" rx="12" fill="#05060c"/>
+<rect x="235" y="388" width="203" height="92" rx="12" fill="#1a1636" stroke="#2cb67d" stroke-opacity=".5"/>
+<rect x="235" y="388" width="203" height="4" rx="2" fill="#2cb67d"/>
+<text x="249" y="414" class="cap" fill="#2cb67d">REGULARIZATION</text>
+<text x="249" y="440" class="v">🏋️ gym</text>
+<text x="249" y="462" class="s" style="font-size:10px">keeps me from overfitting</text>
+<g transform="translate(403,446)"><rect x="-2" y="-2" width="4" height="4" fill="#f2c9a0"/><g class="curl"><rect x="-3" y="-30" width="6" height="30" rx="3" fill="#f2c9a0"/><g transform="translate(0,-32)"><rect x="-13" y="-2" width="26" height="4" rx="2" fill="url(#steel)"/><rect x="-17" y="-8" width="6" height="16" rx="2" fill="#2cb67d"/><rect x="11" y="-8" width="6" height="16" rx="2" fill="#2cb67d"/></g></g></g>
+<rect x="454" y="393" width="203" height="92" rx="12" fill="#05060c"/>
+<rect x="450" y="388" width="203" height="92" rx="12" fill="#1a1636" stroke="#3ab7ff" stroke-opacity=".5"/>
+<rect x="450" y="388" width="203" height="4" rx="2" fill="#3ab7ff"/>
+<text x="464" y="414" class="cap" fill="#3ab7ff">ARCHITECTURE</text>
+<text x="464" y="440" class="v">GenAI × systems</text>
+<text x="464" y="462" class="s" style="font-size:10px">LLMs on top, C++ underneath</text>
+<rect x="669" y="393" width="203" height="92" rx="12" fill="#05060c"/>
+<rect x="665" y="388" width="203" height="92" rx="12" fill="#1a1636" stroke="#ff6ec7" stroke-opacity=".5"/>
+<rect x="665" y="388" width="203" height="4" rx="2" fill="#ff6ec7"/>
+<text x="679" y="414" class="cap" fill="#ff6ec7">EVAL</text>
+<text x="679" y="440" class="v">honest benchmarks</text>
+<text x="679" y="462" class="s" style="font-size:10px">no vanity metrics</text>
+<text x="24" y="509" class="s">next epoch:</text>
+<rect x="112" y="496" width="560" height="16" rx="8" fill="#ffffff" fill-opacity=".06"/>
+<rect x="112" y="496" width="470" height="16" rx="8" fill="#7f5af0"/><rect x="112" y="496" width="470" height="16" rx="8" fill="url(#stripes)"/>
+<text x="690" y="509" class="t" style="fill:#ffd166">loading: your team <tspan class="blink">▌</tspan></text>
+<text x="450.0" y="538" class="s" text-anchor="middle">tip: hiring managers can stop training early by sending an offer 🙂</text>
+</svg>

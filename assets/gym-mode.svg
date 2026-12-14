@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="344" viewBox="0 0 914 344">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1a"/><stop offset="1" stop-color="#151030"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f5f9"/><stop offset=".5" stop-color="#9aa4b2"/><stop offset="1" stop-color="#4a5260"/></linearGradient>
+<linearGradient id="plateP" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d2a99"/><stop offset=".45" stop-color="#9c84ff"/><stop offset="1" stop-color="#2a1670"/></linearGradient>
+<linearGradient id="plateG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b4a30"/><stop offset=".45" stop-color="#5ee0a6"/><stop offset="1" stop-color="#0b4a30"/></linearGradient>
+<radialGradient id="coin" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#9a6b00"/></radialGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.t{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#e6edf3;font-size:13px} .s{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#8b949e;font-size:11px} .h{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:15px;font-weight:700}
+.b{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;fill:#fff;font-size:14px;font-weight:700} .big{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800}
+.chip{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:10.5px;font-weight:700;letter-spacing:1.5px}
+</style>
+<rect x="10" y="12" width="900" height="330" rx="18" fill="#05060c"/>
+<rect x="5" y="6" width="900" height="330" rx="18" fill="#3a2a7a"/>
+<rect width="900" height="330" rx="18" fill="url(#bg)" stroke="#7f5af0" stroke-opacity=".35"/>
+<rect width="900" height="330" rx="18" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="899" height="40" rx="18" fill="#fff" fill-opacity=".03"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="450.0" y="26" class="h" text-anchor="middle">gym_mode.exe</text>
+<text x="876" y="26" class="s" text-anchor="end">// lift() → ship() → repeat</text>
+<style>
+.lift{animation:lift 2.4s ease-in-out infinite}
+@keyframes lift{0%,100%{transform:translateY(0)}40%,55%{transform:translateY(-62px)}}
+.arms{animation:arms 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes arms{0%,100%{transform:scaleY(.29)}40%,55%{transform:scaleY(1)}}
+.rep{opacity:0;animation:rep 12s steps(1) infinite}
+@keyframes rep{0%{opacity:1}20%,100%{opacity:0}}
+.mot{animation:mot 2.4s ease-in-out infinite}
+@keyframes mot{0%,30%,60%,100%{opacity:0}42%,52%{opacity:.8}}
+.ln{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:dr 5s ease-out infinite}
+@keyframes dr{0%{stroke-dashoffset:600}60%,100%{stroke-dashoffset:0}}
+.drop{animation:drop 2.4s ease-in infinite}
+@keyframes drop{0%,45%{opacity:0;transform:translateY(0)}55%{opacity:1}100%{opacity:0;transform:translateY(26px)}}
+</style>
+<rect x="143.8" y="52" width="112.4" height="20" rx="10" fill="#7f5af0" fill-opacity=".14" stroke="#7f5af0" stroke-opacity=".6"/><text x="200" y="66" class="chip" fill="#7f5af0" text-anchor="middle">BENCH PRESS</text>
+<rect x="602.2" y="52" width="95.60000000000001" height="20" rx="10" fill="#2cb67d" fill-opacity=".14" stroke="#2cb67d" stroke-opacity=".6"/><text x="650" y="66" class="chip" fill="#2cb67d" text-anchor="middle">GAINS.CSV</text>
+<ellipse cx="200" cy="268" rx="150" ry="14" fill="url(#sh)"/>
+<polygon points="105,228 295,228 310,218 120,218" fill="#4b3aa0"/>
+<rect x="105" y="228" width="190" height="16" fill="#2c2266"/>
+<polygon points="295,228 310,218 310,234 295,244" fill="#1c1545"/>
+<rect x="116" y="244" width="8" height="22" fill="#1c1545"/>
+<rect x="276" y="244" width="8" height="22" fill="#1c1545"/>
+<rect x="77" y="96" width="10" height="170" fill="url(#steel)"/><polygon points="87,96 92,92 92,262 87,266" fill="#3a404b"/>
+<rect x="70" y="196" width="24" height="6" rx="2" fill="#9aa4b2"/>
+<rect x="313" y="96" width="10" height="170" fill="url(#steel)"/><polygon points="323,96 328,92 328,262 323,266" fill="#3a404b"/>
+<rect x="306" y="196" width="24" height="6" rx="2" fill="#9aa4b2"/>
+<circle cx="262" cy="206" r="13" fill="#f2c9a0"/><path d="M250,200 q12,-18 26,-2" fill="#2b1a12"/>
+<rect x="145" y="204" width="105" height="16" rx="8" fill="#7f5af0"/>
+<text x="198" y="216" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:9px;fill:#fff;font-weight:700">ML</text>
+<rect class="arms" x="226" y="113" width="9" height="93" rx="4" fill="#d9ab80"/>
+<rect class="arms" x="236" y="113" width="9" height="93" rx="4" fill="#f2c9a0"/>
+<g class="lift">
+<rect x="60" y="170" width="280" height="7" rx="3" fill="url(#steel)"/>
+<rect x="80.0" y="137.0" width="16" height="72" rx="3" fill="url(#plateP)"/>
+<ellipse cx="96.0" cy="173" rx="4" ry="36.0" fill="#000" fill-opacity=".25"/>
+<rect x="67.0" y="145.0" width="12" height="56" rx="3" fill="url(#plateP)"/>
+<ellipse cx="79.0" cy="173" rx="4" ry="28.0" fill="#000" fill-opacity=".25"/>
+<rect x="304.0" y="137.0" width="16" height="72" rx="3" fill="url(#plateG)"/>
+<ellipse cx="320.0" cy="173" rx="4" ry="36.0" fill="#000" fill-opacity=".25"/>
+<rect x="321.0" y="145.0" width="12" height="56" rx="3" fill="url(#plateG)"/>
+<ellipse cx="333.0" cy="173" rx="4" ry="28.0" fill="#000" fill-opacity=".25"/>
+</g>
+<text x="78" y="290" class="s" text-anchor="middle" style="fill:#b8a4ff">🐛 bugs</text>
+<text x="322" y="290" class="s" text-anchor="middle" style="fill:#8ff0c4">⏰ deadlines</text>
+<line class="mot" x1="170" y1="100" x2="170" y2="88" stroke="#ffd166" stroke-width="2" stroke-linecap="round" style="animation-delay:0.0s"/>
+<line class="mot" x1="200" y1="100" x2="200" y2="88" stroke="#ffd166" stroke-width="2" stroke-linecap="round" style="animation-delay:0.05s"/>
+<line class="mot" x1="230" y1="100" x2="230" y2="88" stroke="#ffd166" stroke-width="2" stroke-linecap="round" style="animation-delay:0.1s"/>
+<text class="drop" x="280" y="196" font-size="12">💧</text>
+<text x="352" y="150" class="s">REPS</text>
+<text class="rep" x="352" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800;fill:#ffd166;animation-delay:0.0s">1</text>
+<text class="rep" x="352" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800;fill:#ffd166;animation-delay:2.4s">2</text>
+<text class="rep" x="352" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800;fill:#ffd166;animation-delay:4.8s">3</text>
+<text class="rep" x="352" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800;fill:#ffd166;animation-delay:7.199999999999999s">4</text>
+<text class="rep" x="352" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:34px;font-weight:800;fill:#ffd166;animation-delay:9.6s">5</text>
+<text x="376" y="186" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#8b949e">/5</text>
+<line x1="420" y1="60" x2="420" y2="280" stroke="#fff" stroke-opacity=".07"/>
+<line x1="470" y1="250" x2="860" y2="250" stroke="#30363d"/><line x1="470" y1="85" x2="470" y2="250" stroke="#30363d"/>
+<line x1="470" y1="133.75" x2="860" y2="133.75" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="470" y1="172.5" x2="860" y2="172.5" stroke="#21262d" stroke-dasharray="3 5"/>
+<line x1="470" y1="211.25" x2="860" y2="211.25" stroke="#21262d" stroke-dasharray="3 5"/>
+<path class="ln" d="M470.0,237.6 L476.5,238.2 L483.0,238.3 L489.5,237.9 L496.0,236.8 L502.5,234.9 L509.0,232.4 L515.5,229.4 L522.0,226.0 L528.5,222.5 L535.0,219.1 L541.5,216.0 L548.0,213.3 L554.5,211.3 L561.0,209.7 L567.5,208.7 L574.0,208.0 L580.5,207.6 L587.0,207.1 L593.5,206.4 L600.0,205.3 L606.5,203.7 L613.0,201.5 L619.5,198.8 L626.0,195.6 L632.5,192.2 L639.0,188.6 L645.5,185.1 L652.0,181.8 L658.5,179.0 L665.0,176.6 L671.5,174.7 L678.0,173.2 L684.5,172.1 L691.0,171.1 L697.5,170.2 L704.0,169.0 L710.5,167.6 L717.0,165.8 L723.5,163.5 L730.0,160.7 L736.5,157.6 L743.0,154.3 L749.5,150.8 L756.0,147.3 L762.5,144.1 L769.0,141.1 L775.5,138.6 L782.0,136.4 L788.5,134.6 L795.0,133.1 L801.5,131.7 L808.0,130.4 L814.5,128.9 L821.0,127.2 L827.5,125.2 L834.0,122.8 L840.5,120.1 L847.0,117.1 L853.5,113.8 L860.0,110.5" stroke="#7f5af0" filter="url(#glow)"/>
+<path class="ln" d="M470.0,243.4 L476.5,242.4 L483.0,240.3 L489.5,237.5 L496.0,234.1 L502.5,230.4 L509.0,226.6 L515.5,223.1 L522.0,220.1 L528.5,217.7 L535.0,216.1 L541.5,215.1 L548.0,214.7 L554.5,214.6 L561.0,214.6 L567.5,214.4 L574.0,213.8 L580.5,212.7 L587.0,210.9 L593.5,208.4 L600.0,205.2 L606.5,201.6 L613.0,197.8 L619.5,193.9 L626.0,190.3 L632.5,187.1 L639.0,184.4 L645.5,182.3 L652.0,180.8 L658.5,179.8 L665.0,179.1 L671.5,178.6 L678.0,177.9 L684.5,176.9 L691.0,175.5 L697.5,173.5 L704.0,170.9 L710.5,167.8 L717.0,164.3 L723.5,160.6 L730.0,156.8 L736.5,153.3 L743.0,150.0 L749.5,147.2 L756.0,144.9 L762.5,143.0 L769.0,141.6 L775.5,140.5 L782.0,139.4 L788.5,138.3 L795.0,137.0 L801.5,135.3 L808.0,133.2 L814.5,130.6 L821.0,127.6 L827.5,124.2 L834.0,120.7 L840.5,117.1 L847.0,113.7 L853.5,110.5 L860.0,107.6" stroke="#2cb67d" filter="url(#glow)" style="animation-delay:.25s"/>
+<circle cx="490" cy="92" r="5" fill="#7f5af0"/><text x="502" y="96" class="t">🏋️ weights lifted</text>
+<circle cx="490" cy="116" r="5" fill="#2cb67d"/><text x="502" y="120" class="t">💻 code shipped</text>
+<text x="860" y="272" class="s" text-anchor="end">time →</text>
+<text x="470" y="272" class="s">correlation: suspiciously high 📈</text>
+<line x1="24" y1="290" x2="876" y2="290" stroke="#fff" stroke-opacity=".07"/>
+<text x="450.0" y="314" class="t" text-anchor="middle">PR <tspan style="fill:#8b949e">(n.)</tspan> 1. personal record 🏋️  2. pull request 💻  <tspan style="fill:#ffd166">— I chase both.</tspan></text>
+</svg>

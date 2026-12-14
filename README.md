@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/simarjeet-kaur-b50462249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://my-digital-portfolio-gilt.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://simarjeet-new-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🏝️_Play_my_portfolio-7F5AF0?style=for-the-badge&logo=threedotjs&logoColor=white"/></a>
   <a href="https://leetcode.com/u/Simarjeet_06/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="mailto:simarjeetkaur6603@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=Simarjeet06&style=for-the-badge&color=2cb67d&label=HUMANS+(%26+BOTS)+HERE"/>
@@ -25,10 +25,10 @@
 
 ---
 
-## 🧬 `model.forward(simarjeet)`
+## 🧬 `train.py --run simarjeet-v2026`
 
 <p align="center">
-  <img src="assets/neural-me.svg" width="100%" alt="An animated neural network: inputs chai, curiosity, gym and bugs flow through hidden layers to an output of shipped code"/>
+  <img src="assets/training-run.svg" width="100%" alt="Animated training dashboard: a neural network with inputs papers, curiosity, discipline, data and bugs; a skills curve that saves checkpoints at Thapar, iOS apps and Zomato GenAI on the way to your team; hyperparameters including gym as regularization; and a progress bar loading the next epoch"/>
 </p>
 
 ---
@@ -44,6 +44,36 @@
 <tr><td>🚀 <b>Intended use</b></td><td>Full-time <b>SDE / AI-ML Engineer</b> roles · Gurgaon/NCR or remote</td></tr>
 <tr><td>🔌 <b>Inference endpoint</b></td><td><a href="mailto:simarjeetkaur6603@gmail.com">simarjeetkaur6603@gmail.com</a></td></tr>
 </table>
+
+---
+
+## 🎮 Achievements Unlocked
+
+<p align="center">
+  <img src="assets/achievements.svg" width="100%" alt="Game-style achievement cards: Shipped to Prod, Thread Wrangler, Made Pixels Talk, Worldbuilder, 9.6 CGPA, Iron Addict"/>
+</p>
+
+---
+
+## 🏝️ Simar's Island: my portfolio, but playable
+
+<p align="center">
+  <a href="https://simarjeet-new-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/▶_Enter_the_island-simarjeet--new--portfolio.vercel.app-2cb67d?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+  </a>
+</p>
+
+> *A small 3D world made of the things I've built.* Skip the scroll-through résumé: drive the van around and explore.
+
+| 🗺️ Stop | What's there |
+|---|---|
+| 🏭 **GenAI factory** | My experience, with LLM pipelines running on the line |
+| 🌳 **Skills grove** | What I work with |
+| 🥾 **Learning trail** | What I'm picking up next |
+| 📻 **Latency FM** | The island's radio station (yes, really) |
+| 📬 **Mailbox** | Say hi |
+
+<sub>🚐 Pro tip: the van drifts. 🌙 Press <kbd>N</kbd> for night mode.</sub>
 
 ---
 
@@ -142,11 +172,13 @@ A single-file pipeline tracker with message templates that I built to run my own
 
 ---
 
-## 📈 Training Log
+## 🏋️ Gym Mode
 
 <p align="center">
-  <img src="assets/training-log.svg" width="100%" alt="A playful training curve of my career: Thapar, iOS apps, Zomato GenAI, and next, your team"/>
+  <img src="assets/gym-mode.svg" width="100%" alt="Animated bench press lifting bugs and deadlines, next to a chart where weights lifted and code shipped rise together"/>
 </p>
+
+> Off-screen, I'm a fitness enthusiast. The discipline carries over: show up, add a little weight, track progress, repeat.
 
 ---
 
