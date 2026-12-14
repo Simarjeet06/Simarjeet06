@@ -47,6 +47,14 @@
 
 ---
 
+## 🎮 Achievements Unlocked
+
+<p align="center">
+  <img src="assets/achievements.svg" width="100%" alt="Game-style achievement cards: Shipped to Prod, Thread Wrangler, Made Pixels Talk, Worldbuilder, 9.6 CGPA, Iron Addict"/>
+</p>
+
+---
+
 ## 🏝️ Simar's Island: my portfolio, but playable
 
 <p align="center">
@@ -169,6 +177,16 @@ A single-file pipeline tracker with message templates that I built to run my own
 <p align="center">
   <img src="assets/training-log.svg" width="100%" alt="A playful training curve of my career: Thapar, iOS apps, Zomato GenAI, and next, your team"/>
 </p>
+
+---
+
+## 🏋️ Gym Mode
+
+<p align="center">
+  <img src="assets/gym-mode.svg" width="100%" alt="Animated bench press lifting bugs and deadlines, next to a chart where weights lifted and code shipped rise together"/>
+</p>
+
+> Off-screen, I'm a fitness enthusiast. The discipline carries over: show up, add a little weight, track progress, repeat.
 
 ---
 
